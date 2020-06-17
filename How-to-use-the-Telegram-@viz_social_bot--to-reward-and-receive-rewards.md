@@ -1,5 +1,3 @@
-# How to use the Telegram @viz_social_bot  to reward and receive rewards
-
 * [Bot features](#bot)
 * [Installation](#installation)
 * [Account registration](#reg)
